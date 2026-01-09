@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Dhurandhar",
+    "rating": 9.01,
+    "summary": "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dicta amet ipsam voluptate assumenda odio. Nemo unde, consectetur minima sit fugiat neque repellat fuga ea ipsum? Amet dicta alias ipsum veniam!",
+    "image": "/Dhurandhar.webp",
+    "age": 18,
+    "genre": "Action"
+  },
+  {
+    "name": "Shadow Strike",
+    "rating": 8.4,
+    "summary": "An action-packed thriller where secrets unravel as the hero fights to save the city from a hidden enemy.",
+    "image": "/Shadow Strike.png",
+    "age": 16,
+    "genre": "Thriller"
+  },
+  {
+    "name": "Mystic Journey",
+    "rating": 7.9,
+    "summary": "A fantasy adventure across magical lands where friendship and courage are tested.",
+    "image": "/Mystic Journey.png",
+    "age": 20,
+    "genre": "Fantasy"
+  },
+  {
+    "name": "Love in Autumn",
+    "rating": 9.3,
+    "summary": "A romantic drama exploring the complexities of love, heartbreak, and new beginnings.",
+    "image": "/love.png",
+    "age": 15,
+    "genre": "Romance"
+  },
+  {
+    "name": "Galactic Wars",
+    "rating": 8.8,
+    "summary": "Epic space battles and interstellar politics unfold in this futuristic saga.",
+    "image": "/GW.png",
+    "age": 13,
+    "genre": "Sci-Fi"
+  }
+]
